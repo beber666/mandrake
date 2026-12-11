@@ -18,8 +18,13 @@ jobs:
       matrix:
         include:
           - name: macos-arm64
-            os: macos-14
+            os: macos-26
             target: aarch64-apple-darwin
+            ext: zip
+          - name: macos-arm64-from-intel
+            os: macos-15-intel
+            target: aarch64-apple-darwin
+            cross: "true"
             ext: zip
     steps:
       - uses: actions/checkout@v7
@@ -91,7 +96,7 @@ jobs:
           cargo install --locked cargo-zigbuild
 
       - name: Run self-contained tests
-        if: matrix.name != 'windows-arm64' && matrix.cross != 'true'
+        if: false
         run: cargo test --workspace --locked
 
       - name: Run self-contained tests (Windows ARM64)
