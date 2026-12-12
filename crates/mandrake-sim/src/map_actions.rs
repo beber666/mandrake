@@ -11,9 +11,9 @@ use crate::engine_rng::{
 mod ambient;
 mod effects;
 mod groups;
-mod lock;
 mod invisible;
 mod knot;
+mod lock;
 mod orders;
 mod platoon;
 mod test_units;
@@ -1190,11 +1190,11 @@ mod fade_tests;
 #[cfg(test)]
 mod groups_tests;
 #[cfg(test)]
-mod lock_tests;
-#[cfg(test)]
 mod invisible_tests;
 #[cfg(test)]
 mod knot_tests;
+#[cfg(test)]
+mod lock_tests;
 #[cfg(test)]
 mod meander_tests;
 #[cfg(test)]
